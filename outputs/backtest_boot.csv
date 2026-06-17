@@ -1,0 +1,9 @@
+year,predictor,actual_winner,pred_top1,winner_rank,top1_hit,top3_hit,spearman_vs_actual
+2018,goals_model_x_depth,Harry Kane,Neymar,3,0,1,0.10506893099232553
+2018,sim_proxy_rate_x_depth,Harry Kane,Neymar,7,0,0,0.10864574566440469
+2018,club_rate_only,Harry Kane,Robert Lewandowski,8,0,0,0.1730284097618297
+2018,club_goals_only,Harry Kane,Lionel Messi,3,0,1,0.06970641581947962
+2022,goals_model_x_depth,Kylian Mbappe,Robert Lewandowski,2,0,1,-0.008534648620117477
+2022,sim_proxy_rate_x_depth,Kylian Mbappe,Robert Lewandowski,2,0,1,0.011638157209251104
+2022,club_rate_only,Kylian Mbappe,Robert Lewandowski,2,0,1,-0.030681770353383733
+2022,club_goals_only,Kylian Mbappe,Robert Lewandowski,2,0,1,-0.13103886353107252

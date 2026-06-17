@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+statsmodels
+scipy
+kagglehub  # Phase 3 backtest: real 2021-22 club stats for the goals model
+# Optional GPU acceleration for the Monte Carlo simulation (use device 2):
+# torch

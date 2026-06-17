@@ -1,0 +1,49 @@
+team,group,P_advance,P_win_group
+Mexico,A,0.8928,0.47774
+South Korea,A,0.73632,0.23414
+UEFA_Playoff_D,A,0.64416,0.2017
+South Africa,A,0.43898,0.08642
+Switzerland,B,0.90316,0.46598
+Canada,B,0.806,0.28244
+UEFA_Playoff_A,B,0.65216,0.1974
+Qatar,B,0.34092,0.05418
+Brazil,C,0.99226,0.78032
+Morocco,C,0.86492,0.15448
+Scotland,C,0.65844,0.06224
+Haiti,C,0.09014,0.00296
+United States,D,0.8709,0.46408
+Australia,D,0.64744,0.1824
+UEFA_Playoff_C,D,0.63898,0.21116
+Paraguay,D,0.56532,0.14236
+Germany,E,0.98048,0.73478
+Ecuador,E,0.7398,0.13354
+Côte d’Ivoire,E,0.70532,0.11624
+Curaçao,E,0.20748,0.01544
+Netherlands,F,0.89406,0.46148
+Japan,F,0.76866,0.2616
+UEFA_Playoff_B,F,0.63796,0.19892
+Tunisia,F,0.41712,0.078
+Belgium,G,0.95026,0.64376
+Egypt,G,0.70992,0.17676
+Iran,G,0.58704,0.1157
+New Zealand,G,0.40978,0.06378
+Spain,H,0.97218,0.62654
+Uruguay,H,0.89556,0.28584
+Saudi Arabia,H,0.57828,0.07566
+Cape_Verde,H,0.17266,0.01196
+France,I,0.92484,0.5472
+Senegal,I,0.67546,0.17762
+Interconf_Playoff_2,I,0.64064,0.19276
+Norway,I,0.459,0.08242
+Argentina,J,0.98966,0.7723
+Austria,J,0.84756,0.16874
+Algeria,J,0.54632,0.04934
+Jordan,J,0.17374,0.00962
+Portugal,K,0.9407,0.5596
+Colombia,K,0.79682,0.22634
+Interconf_Playoff_1,K,0.65054,0.1796
+Uzbekistan,K,0.28894,0.03446
+England,L,0.92464,0.5144
+Croatia,L,0.7952,0.25086
+Panama,L,0.64572,0.1888
+Ghana,L,0.33076,0.04594
